@@ -1,0 +1,12 @@
+{
+  "note": "Giảm từ 200 xuống 100 ảnh CARLA để kiểm tra liệu tỷ lệ ảnh thật cao hơn có giúp phát hiện trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

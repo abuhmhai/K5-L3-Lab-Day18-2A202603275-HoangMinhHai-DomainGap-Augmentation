@@ -1,0 +1,17 @@
+{
+  "note": "Lật ngang với xác suất 0,5 để kiểm tra liệu đổi hướng xe và người có giúp mô hình tổng quát hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Giữ 100 ảnh CARLA nhưng chỉ lấy cảnh ban ngày, khô và quang để kiểm tra tác động của việc lọc theo điều kiện cảnh.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

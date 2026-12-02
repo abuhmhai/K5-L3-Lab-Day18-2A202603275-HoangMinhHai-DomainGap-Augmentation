@@ -1,0 +1,18 @@
+{
+  "note": "Thêm mosaic với xác suất 0,5 để kiểm tra liệu ghép cảnh có cải thiện phát hiện vật thể ở các kích thước khác nhau.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
